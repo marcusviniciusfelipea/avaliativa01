@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+</head>
+<body>
+    <form action="{% url 'correcao'%}" method="post">
+        {% csrf_token %}
+        <h1>
+            Quiz  
+        </h1>
+                Nome:
+            <input type="text" name="usuario">
+            <p>Responda as questões a seguir sobre He-man:</p>
+            1: Qual o nome da irmã do He-man?<br>
+            <input type='radio' name='pergunta'> Adora<br>
+            <input type='radio' name='pergunta'> She-ra<br>
+            <input type='radio' name='pergunta'> Catira<br>
+            <p></p>
+
+            2: Qual é o nome do lugar onde se passa o desenho?<br>
+            <input type='radio' name='pergunta2'> Arendelle<br>
+            <input type='radio' name='pergunta2'> Etéria<br>
+            <input type='radio' name='pergunta2'> Eternia<br>
+            <p></p>
+            3: Qual o nome do maior oponente do He-man?<br>
+            <input type='radio' name='pergunta3'> Vingador<br>
+            <input type='radio' name='pergunta3'> Esqueleto<br>
+            <input type='radio' name='pergunta3'> Hordak<br>
+            <p></p>
+            <input type="submit" value="CORRIGIR"> 
+
+    </form>
+</body>
+</html>
